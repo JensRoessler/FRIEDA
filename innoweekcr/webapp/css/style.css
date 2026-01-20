@@ -1,0 +1,14 @@
+.sapUiTableCell{
+    white-space: pre;
+    font-family:'Courier New', Courier, monospace;
+}
+
+.sapUiTableCell .sapMObjStatusWrapper,.sapUiTableCell .sapMObjStatus {
+    white-space: pre;
+}
+
+
+.sapUiTable {
+    font-family: 'Courier New', Courier, monospace;
+}
+
